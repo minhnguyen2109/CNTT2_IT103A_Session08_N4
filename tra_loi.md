@@ -1,0 +1,2 @@
+1. Khi chưa đặt `z-index` cho `.overlay`, chọn Kiểm tra trên tên phòng khám sẽ chọn `<p class="site-name">Nha khoa Răng Xinh</p>`. Vì `header` có `z-index: 10` còn `.overlay` có `z-index: auto`, phần đầu trang nằm trên lớp phủ và nhận thao tác chuột.
+2. Nếu bỏ `position: relative` của `.dialog`, nút “Đóng” sẽ lấy `.overlay` làm điểm tựa vì đây là phần tử tổ tiên gần nhất có `position` khác `static`. Khi đó nút cách mép trên và mép phải của lớp phủ 0.75rem.
